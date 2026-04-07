@@ -1,0 +1,38 @@
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# LangGraph & LangChain
+langgraph>=0.0.50
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+
+# Database
+neo4j>=5.15.0
+redis>=5.0.0
+
+# ML & Embeddings
+sentence-transformers>=2.2.2
+torch>=2.1.0
+numpy>=1.24.0
+
+# Data Validation & Settings
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+structlog>=23.2.0
+httpx>=0.25.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+respx>=0.20.0
+
+# Development
+black>=23.0.0
+ruff>=0.1.0
+mypy>=1.7.0
